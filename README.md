@@ -4,7 +4,7 @@
 
 > Building AI systems that can see, hear, reason, and act.
 
-I'm a dual degree student at **BITS Pilani** (B.E. Manufacturing + M.Sc. Biological Sciences, 2027) focused on building real-world AI systems, automation platforms, computer vision pipelines, and multi-agent workflows.
+I'm a student at **BITS Pilani**  focused on building real-world AI systems, automation platforms, computer vision pipelines, and multi-agent workflows.
 
 Most of my work sits at the intersection of:
 
@@ -167,41 +167,7 @@ A collection of real-time computer vision experiments and applications.
 Repository:
 ➡️ https://github.com/D3vil13/my-opencv-projects
 
----
 
-# Professional Experience
-
-## AI / SDE Intern — Raisn.ai
-
-Worked on production AI systems involving:
-
-* 7-agent asynchronous LangGraph workflows
-* Automated lead-to-delivery pipelines
-* LLM compliance validation loops
-* AI-generated personalized marketing assets
-* Persona scoring engines
-* Multi-table workflow logging systems
-
----
-
-## AI/ML Intern — DeTrace
-
-Worked on industrial ML systems for:
-
-* Battery defect detection
-* Anomaly detection
-* Supply chain analytics
-* Quality management systems
-
-Models included:
-
-```text
-Regression
-SVM
-LOF
-Mahalanobis Distance
-SPRT
-```
 
 ---
 
@@ -220,7 +186,6 @@ SPRT
 
 ![FastAPI](https://img.shields.io/badge/FastAPI-black?style=for-the-badge\&logo=fastapi)
 ![Django](https://img.shields.io/badge/Django-black?style=for-the-badge\&logo=django)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-black?style=for-the-badge\&logo=postgresql)
 ![MySQL](https://img.shields.io/badge/MySQL-black?style=for-the-badge\&logo=mysql)
 
 ### DevOps
@@ -246,25 +211,15 @@ Workflow Engines
 
 ---
 
-# Current Mission
 
-Building AI systems that move beyond chat interfaces and interact with the real world through:
-
-* vision
-* voice
-* automation
-* decision making
-* orchestration
-
----
 
 ## Connect
 
-LinkedIn: [Add LinkedIn]
+LinkedIn: [www.linkedin.com/in/dev1302shah]
 
 Portfolio: Coming Soon
 
-Email: [f20221018@pilani.bits-pilani.ac.in](mailto:f20221018@pilani.bits-pilani.ac.in)
+Email: [E-mail](mailto:shah.dev.1302@gmail.com)
 
 ---
 
